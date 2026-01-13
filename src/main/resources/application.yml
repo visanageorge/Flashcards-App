@@ -1,0 +1,19 @@
+server:
+  port: 8099
+
+spring:
+  application:
+    name: flashcardsapp
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/flashcards
+    username: flashcards_user
+    password: "flashcards2025"
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
